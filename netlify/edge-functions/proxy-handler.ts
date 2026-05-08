@@ -20,6 +20,7 @@ const PROXY_MAP: Record<string, string> = {
   "/fireworks": "https://api.fireworks.ai",
   "/openrouter": "https://openrouter.ai/api",
   // 任意网址
+  "/plotreel":"https://plotreel.com/api",
   "/hexo": "https://hexo-gally.vercel.app", 
   "/hexo2": "https://hexo-987.pages.dev",
   "/halo": "https://blog.gally.dpdns.org",
